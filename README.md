@@ -4,7 +4,7 @@ View my portfolio at https://lekipising.com <br/>
 <h3 align="center">Let's connect:</h3>
 <p align="center">
 <a href="https://twitter.com/lekipising" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="lekipising" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/liplan0lekipising/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="liplan0lekipising" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/lekipising/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="lekipising" height="30" width="40" /></a>
 </p>
 <br />
 <h3 align="left">🧰 Tools I use in my crafts</h3>
